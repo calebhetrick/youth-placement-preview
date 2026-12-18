@@ -2,7 +2,7 @@
 
 A clickable demo website for youth placement programs in Pennsylvania (foster care, group homes, independent living and community-based services).
 
-**Live preview:** https://hetty-165.github.io/youth-placement-preview/
+**Live preview:** https://calebhetrick.github.io/youth-placement-preview/
 
 ## What it includes
 
