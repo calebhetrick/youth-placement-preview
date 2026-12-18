@@ -17,4 +17,5 @@ A clickable demo website for youth placement programs in Pennsylvania (foster ca
 
 - Items in **[brackets]** are placeholders for the client's own information. Use the "Hide highlights" button to preview the page without them.
 - Forms are demo-only: they validate but send nothing, and they never ask for a youth's name or case details.
+- Marked noindex so search engines don't list it.
 - One self-contained file (`index.html`): fonts and graphics are embedded, with no outside requests.
